@@ -26,10 +26,10 @@ Use **Save offline copy** only if you want a local copy of the courses and loade
 
 | Area | Status |
 |---|---|
-| Sign-in, course grid and archive | Live Google Workspace sign-in and restart restoration verified. Google returned 41 courses with 17 active and 24 archived. The live check decoded all 11 distinct banner URLs returned by the 17 active courses. The palette and crop still need a side-by-side visual check. |
+| Sign-in, course grid and archive | Live Google Workspace sign-in and restart restoration verified. The course list returned active and archived classes, and the live check decoded the banner URLs returned for active courses. The palette and crop still need a side-by-side visual check. |
 | Class card teachers | A background batch reads display names for the course owner IDs returned with enrolled courses. Names appear below the section on Home cards and stay in memory. |
 | Email from People | Choose Email beside a class member to open your default mail app when Classroom returns an address for that member. The app keeps addresses in memory. |
-| Hidden classes | The course list and the signed-in student's membership lookup agreed for all 17 active Google Workspace classes, including two hidden classes. The card menu uses the Android member-visibility update. Both update encodings were checked offline. |
+| Hidden classes | The course list and the signed-in student's membership lookup agreed for all active Google Workspace classes, including hidden ones. The card menu uses the Android member-visibility update. Both update encodings were checked offline. |
 | Class order | The signed-in Google Workspace account supplied sort keys for all 15 visible classes. ReorderCourse encodes the moving class and its adjacent classes. Offline tests cover first, last, intermediate and invalid placements. No live class order was changed. |
 | Stream, Classwork, People, comments and grades | Live read paths returned published items, topics, classmate and teacher display names, class comments, own submissions and released grades. Pages now load on navigation. |
 | Stream layout and comments | Announcements display their full formatted text and attachment buttons inline. Upcoming work appears alongside the Stream on wider windows. The class-comment composer checks the current user's permissions while existing threads load and refresh independently. |
@@ -77,7 +77,7 @@ Use **Save offline copy** only if you want a local copy of the courses and loade
 | Drive folder browsing | The native picker in Stream and Your work has Recent, My Drive and Shared with me. Locations load when opened, and scrolling near the end fetches the next page. Open a returned folder to browse its direct children, use Back to return, and search within the current folder. The picker reads file metadata. |
 | Remaining parity | Rich private-comment formatting, recording attachments, teacher moderation, classwork editing, and other web workflows still have gaps. |
 
-See [protocol evidence](analysis/feature-parity.md) for the details.
+
 
 ## Build again
 

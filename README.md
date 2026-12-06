@@ -4,6 +4,8 @@ A native Google Classroom client for Apple Silicon Macs, built with Rust and Ice
 
 ![Classroom for Mac dashboard showing sample classes and upcoming work](assets/dashboard-demo.png)
 
+> **Read this first.** Classroom for Mac is an unofficial, independent project. It is not made or endorsed by Google. Live sign-in uses an unofficial route that Google does not support, so it can stop working at any time, and using it with a school or organisation account may break that organisation's rules or get the account flagged. Use an account you are authorised to access, at your own risk. **Try demo** runs with sample data and never contacts Google.
+
 Open classes, browse Stream and Classwork, check deadlines and submissions, and see released grades. The app keeps archived classes in a separate view, loads pages as you open them, and can save an optional SQLite offline copy. Google sign-in and Google Docs editing open in their own browser windows.
 
 ## Build on macOS
@@ -41,7 +43,5 @@ Live verification has focused on read-only Google Workspace workflows. Account c
 - [Desktop application](src/bin/classroom-desktop/) contains native screens, feature state, shared controls, and the system appearance palette. The [update modules](src/bin/classroom-desktop/update/) define feature messages and handle user actions and background results. The [desktop tests](src/bin/classroom-desktop/tests.rs) exercise navigation and workflows.
 - [Backend modules](src/desktop_auth/) handle Classroom and Drive requests. [Protocol definitions](proto/) describe the messages they exchange. [macOS packaging](desktop/) contains the bundle script and its runtime helpers.
 - [Release tags](https://github.com/harrisonk0/classroom-rs/tags)
-- [Recovered protocol evidence](analysis/feature-parity.md)
-- [Earlier protocol and OAuth experiments](analysis/protocol-notes.md)
 
 Classroom for Mac is an independent project.
